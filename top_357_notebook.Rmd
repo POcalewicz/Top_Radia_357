@@ -1,0 +1,563 @@
+---
+title: "R Notebook"
+output: html_notebook
+---
+
+```{r}
+library(tidyverse)
+library(readxl)
+library(plotly)
+library(ggrepel)
+library(wesanderson)
+library(ggalluvial)
+library(ggsankey)
+
+theme_set(theme_light())
+```
+
+```{r}
+df <- read_excel("data/top_radia_357.xlsx")
+df <- df |> mutate(id = str_c(artysta, tytul, sep = " - ", collapse = NULL))
+```
+
+```{r}
+df
+```
+
+
+
+
+```{r}
+nb_songs_top <- 20
+
+line_chart_top <- df |>
+    group_by(notowanie) |>
+    slice_min(pozycja, n=nb_songs_top) |>
+    ungroup() |>
+    ggplot(aes(x = notowanie, y = pozycja, colour = id, group=id)) + 
+    geom_line() +
+    geom_point() +
+    theme_minimal() +
+    scale_y_continuous(breaks = seq(1, nb_songs_top, by = 1),
+                       trans = scales::reverse_trans()) +
+    theme(legend.position = "none")
+
+line_chart_top
+```
+
+```{r}
+ggplotly(line_chart_top)
+```
+
+
+# Ciekawostki
+
+```{r}
+top_artist_summary <- df |>
+    group_by(artysta) |>
+    summarise(liczba_wystapien = n(),
+              liczba_notowan = n_distinct(notowanie),
+              liczba_unikalnych_piosenek = n_distinct(tytul),
+              mediana_pozycji = median(pozycja),
+              srednia_pozycja = round(mean(pozycja),2)
+              ) |>
+    arrange(srednia_pozycja)
+
+top_artist_summary
+```
+
+```{r}
+# Artyści z największą liczbą piosenek w top
+top_unique_songs <- top_artist_summary |>
+    arrange(desc(liczba_unikalnych_piosenek)) |>
+    slice_max(liczba_unikalnych_piosenek, n=15) |>
+    select(artysta, liczba_unikalnych_piosenek)
+
+top_unique_songs |>
+    mutate(artysta = fct_reorder(artysta, liczba_unikalnych_piosenek)) |>
+    ggplot(aes(liczba_unikalnych_piosenek, artysta)) +
+    geom_col(fill = "#F95F1F", alpha = 0.75) +
+    geom_label(aes(label = liczba_unikalnych_piosenek)) +
+    labs(title = "Kto miał najwięcej piosenek w Top Radia 357?",
+         x = "Liczba unikalnych utworów", y = "",
+         caption = "źródło: pocalewicz.com")
+```
+
+
+```{r}
+# Artyści z największą liczbą piosenek w top
+top_total_songs <- top_artist_summary |>
+    arrange(desc(liczba_wystapien)) |>
+    slice_max(liczba_wystapien, n=15) |>
+    select(artysta, liczba_wystapien)
+
+top_total_songs |>
+    mutate(artysta = fct_reorder(artysta, liczba_wystapien)) |>
+    ggplot(aes(liczba_wystapien, artysta)) +
+    geom_col(fill = "#F95F1F", alpha = 0.75) +
+    geom_label(aes(label = liczba_wystapien)) +
+    labs(title = "Ile razy piosenki artysty/zespołu pojawiły się w Top Radia 357?",
+         x = "", y = "", caption = "źródło: pocalewicz.com")
+```
+
+
+```{r}
+df |>
+    inner_join(
+        top_unique_songs,
+        "artysta",
+        "inner"
+    ) |>
+    mutate(artysta = fct_reorder(artysta, liczba_unikalnych_piosenek, .desc = TRUE)) %>%
+    ggplot(aes(x = notowanie, y = pozycja, group=tytul, colour = artysta)) + 
+    geom_line(alpha = 0.5, linewidth = 0.8) +
+    geom_point(alpha = 0.5, size = 1) +
+    facet_wrap(vars(artysta), ncol = 4) +
+    theme_minimal() +
+    scale_y_continuous(trans = scales::reverse_trans()) +
+    theme(legend.position = "none") +
+    labs(x = "Notowanie", y = "Pozycja",
+         title = "Miejsca w Top Radia 357 artystów z największą liczbą utworów",
+         subtitle = "Każda linia to jedna piosenka",
+         caption = "źródło: pocalewicz.com")
+```
+
+```{r}
+df |>
+    inner_join(
+        top_total_songs,
+        "artysta",
+        "inner"
+    ) |>
+    mutate(artysta = fct_reorder(artysta, liczba_wystapien, .desc = TRUE)) %>%
+    ggplot(aes(x = notowanie, y = pozycja, group=tytul, colour = artysta)) + 
+    geom_line(alpha = 0.5, linewidth = 0.8) +
+    geom_point(alpha = 0.5, size = 1) +
+    facet_wrap(vars(artysta), ncol = 4) +
+    theme_minimal() +
+    scale_y_continuous(trans = scales::reverse_trans()) +
+    #scale_color_gradientn(colors = wes_palette("Zissou1", n=100)) +
+    theme(legend.position = "none") +
+    labs(x = "Notowanie", y = "Pozycja",
+         title = "Miejsca w Top Radia 357 artystów z największą liczbą wystąpień",
+         subtitle = "Każda linia to jedna piosenka",
+         caption = "źródło: pocalewicz.com")
+```
+## Średnia pozycja artysty per notowanie
+
+```{r}
+df |>
+    group_by(artysta, notowanie) |>
+    summarise(liczba_wystapien = n(),
+              liczba_notowan = n_distinct(notowanie),
+              liczba_unikalnych_piosenek = n_distinct(tytul),
+              mediana_pozycji = median(pozycja),
+              srednia_pozycja = round(mean(pozycja),2)
+              ) |>
+    arrange(desc(liczba_unikalnych_piosenek)) |>
+    slice_max()
+```
+
+
+
+
+## Piosenki, które tylko raz się pojawiły
+
+```{r}
+single_hits_artists <- top_artist_summary |>
+    filter(liczba_unikalnych_piosenek == 1) |>
+    filter(liczba_notowan == 1) |>
+    pull(artysta)
+
+df |>
+    filter(artysta %in% single_hits_artists) |>
+    arrange(pozycja) |>
+    select(pozycja, artysta, tytul, notowanie, id) |>
+    #slice_max(-pozycja, n = 40) |>
+    mutate(id = fct_reorder(id, -pozycja)) |>
+    ggplot(aes(pozycja, id, colour = notowanie)) +
+    geom_point(size = 3) +
+    #geom_col(alpha = 0.8) +
+    scale_colour_manual(values = wes_palette("Darjeeling1"))
+```
+
+```{r}
+df |>
+    filter(str_detect(opis, "Nowość")) |>
+    filter(!notowanie == "#1") |>
+    ggplot(aes(x = notowanie, y = pozycja, colour = notowanie)) +
+    geom_jitter(width = 0.25) +
+    #geom_point() +
+    #scale_y_continuous(trans = scales::reverse_trans()) +
+    scale_x_discrete(limits=rev) +
+    labs(y = "Pozycja", x = "Notowanie") +
+    coord_flip() +
+    theme_minimal() +
+    theme(legend.position = "none")
+```
+
+## Ostatnie notowanie każdej piosenki
+
+```{r}
+df |>
+    group_by(id) |>
+    summarise(max_notowanie = max(notowanie),
+              min_notowanie = min(notowanie)) |>
+    ungroup() |>
+    group_by(min_notowanie, max_notowanie) |>
+    count() |>
+    ungroup() |>
+    ggplot(aes(max_notowanie, min_notowanie, fill = n)) +
+    geom_tile(alpha = 0.75) +
+    geom_text(aes(label = n)) +
+    scale_fill_gradientn(colours = rev(wes_palette("Zissou1", 100, type = "continuous"))) +
+    labs(y = "Pierwsze notowanie utworu", x = "Ostatnie notowanie utworu") +
+    theme(legend.position = "none")
+```
+
+```{r}
+df |>
+    ggplot(aes(notowanie, pozycja, group=id)) +
+    geom_line(alpha=.25) +
+    scale_y_continuous(trans = scales::reverse_trans())
+```
+
+
+## Pierwsza 20
+
+```{r}
+nb_songs_top <- 20
+
+id_order <- df %>%
+  filter(notowanie == "#5") %>%
+  arrange(desc(pozycja)) %>%
+  pull(id)
+
+df |>
+    group_by(notowanie) |>
+    slice_min(pozycja, n=nb_songs_top) |>
+    ungroup() |>
+    mutate(id = factor(id, levels = id_order)) |>
+    ggplot(aes(x = notowanie, y = id, fill = pozycja)) +
+    geom_tile(alpha = 0.75) +
+    geom_text(aes(label = pozycja)) +
+    scale_fill_gradientn(colours = rev(wes_palette("Zissou1", 100, type = "continuous"))) +
+    theme_minimal() +
+    labs(x="Notowanie", y="",
+         title = "Jak zmieniała się pierwsza 20-stka Top Radia 357",
+         subtitle = "Piosenki posortowane według pozycji w notowaniu #5") +
+    theme(legend.position = "none")
+```
+## Pierwsza 20, ale uwzględnij wszystkie pozycje utworów
+
+
+```{r}
+
+top_20_wszystkie <- df %>%
+  filter(pozycja < 21) %>%
+  pull(id)
+
+df |>
+    filter(id %in% top_20_wszystkie) |>
+    mutate(id = factor(id, levels = id_order)) |>
+    ggplot(aes(x = notowanie, y = id, fill = pozycja)) +
+    geom_tile(alpha = 0.75) +
+    geom_text(aes(label = pozycja)) +
+    scale_fill_gradientn(colours = rev(wes_palette("Zissou1", 100, type = "continuous"))) +
+    theme_minimal() +
+    labs(x="Notowanie", y="",
+         title = "Miejsca piosenek, które chociaż raz były w pierwszej 20-stce Top Radia 357",
+         subtitle = "Piosenki posortowane według pozycji w notowaniu #5") +
+    theme(legend.position = "none")
+```
+```{r}
+df |>
+    filter(id %in% top_20_wszystkie) |>
+    ggplot(aes(notowanie, pozycja, colour = id, group = id)) +
+    geom_line() +
+    theme(legend.position = "none") +
+    scale_y_continuous(trans = scales::reverse_trans())
+```
+
+
+
+```{r}
+df |>
+    group_by(notowanie) |>
+    slice_min(pozycja, n=nb_songs_top) |>
+    ungroup() |>
+    mutate(id = fct_reorder(id, -pozycja, mean)) |>
+    ggplot(aes(x = notowanie, y = id, fill = pozycja)) +
+    geom_tile(alpha = 0.75) +
+    geom_text(aes(label = pozycja)) +
+    scale_fill_gradientn(colours = rev(wes_palette("Zissou1", 100, type = "continuous"))) +
+    labs(x="Notowanie", y="",
+         title = "Jak zmieniała się pierwsza 20-stka Top Radia 357",
+         subtitle = "Piosenki posortowane według średniej pozycji w top 20") +
+    theme(legend.position = "none")
+```
+
+```{r}
+df |>
+    group_by(notowanie) |>
+    slice_min(pozycja, n=nb_songs_top) |>
+    ungroup() |>
+    mutate(id = fct_reorder(id, -pozycja, mean))
+```
+
+
+```{r}
+df |>
+    group_by(id) |>
+    summarise(avg = round(mean(pozycja), 2),
+              md  = median(pozycja),
+              n = n()) |>
+    arrange(avg)
+```
+
+```{r}
+df |>
+    group_by(id) |>
+    summarise(times_on_list = n()) |>
+    ungroup() |>
+    group_by(times_on_list) |>
+    summarise(n = n()) |>
+    ungroup() |>
+    arrange(times_on_list) |>
+    ggplot(aes(times_on_list, n)) +
+    geom_col(fill = "#F95F1F", alpha = 0.75) +
+    geom_label(aes(label = n)) +
+    coord_flip() +
+    labs(y = "Liczba piosenek" , x = "Liczba wystąpień w Top",
+         title = "Ile razy każda piosenka była na liście Top Radia 357", 
+         caption = "źródło: pocalewicz.com")
+```
+
+
+```{r}
+# rgb(249, 95, 31)
+
+df |>
+    filter(str_detect(opis, "Nowość")) |>
+    group_by(notowanie) |>
+    summarise(n = n()) |>
+    ggplot(aes(x = notowanie, y = n)) +
+    geom_col(fill = "#F95F1F", alpha = 0.75) +
+    geom_label(aes(label = n)) +
+    labs(x = "Notowanie", y = "Liczba nowości",
+         title = "Liczba nowości w każdym notowaniu Top Radia 357",
+         caption = "źródło: pocalewicz.com")
+```
+
+```{r}
+rank_diff <- df |>
+    group_by(id) |>
+    summarise(max_miejsce = max(pozycja),
+              min_miejsce = min(pozycja),
+              sd_miejsce  = round(sd(pozycja),2),
+              liczba_miejsc = n()
+              ) |>
+    mutate(roznica_miejsc = max_miejsce - min_miejsce) |>
+    #filter(liczba_miejsc > 1) |>
+    arrange(desc(roznica_miejsc))
+
+rank_diff
+```
+
+
+
+# Różnice w rankingach
+
+```{r}
+rank_diff |>
+    top_n(10)
+```
+
+```{r}
+rank_diff_top <- df |>
+    inner_join(
+        rank_diff |>
+            filter(liczba_miejsc > 1) |>
+            slice_max(roznica_miejsc, n = 20) |>
+            select(id),
+        "id",
+        "innner"
+    )
+
+df_labels <- rank_diff_top |>
+  group_by(id) |>
+  slice_max(notowanie, n = 1) |>
+  ungroup() |>
+  mutate(label = id)
+
+
+chart_top_diff <- rank_diff_top |>
+    #mutate(label = if_else(notowanie == max(notowanie), as.character(id), NA_character_)) |>
+    ggplot(aes(x = notowanie, y = pozycja, colour = id, group = id)) +
+    geom_line(size = 1) +
+    geom_point() +
+    geom_label_repel(
+        data = df_labels,
+        aes(label = label),
+        nudge_x = 1.8,  # Slight offset to avoid overlap
+        direction = "y",
+        na.rm = TRUE,
+        show.legend = FALSE
+    ) +
+    #scale_x_discrete(breaks = seq(1, 5, by = 1) +
+    theme(legend.position = "none")
+
+chart_top_diff
+```
+
+
+
+
+```{r}
+rank_diff_top |>
+    mutate(id = fct_reorder(id, pozycja, .fun = mean, .desc = FALSE)) %>%
+    ggplot(aes(x = notowanie, y = pozycja, colour = id, group = id)) +
+    geom_line(size = 1) +
+    geom_point() +
+    facet_wrap(vars(id), nrow = 4) +
+    scale_y_continuous(trans = scales::reverse_trans()) +
+    theme_minimal() +
+    labs(title = "Utwory z największą różnicą pozycji na liście Top Radia 357",
+         subtitle = "Dla piosenek, które pojawiły się co najmniej dwa razy",
+         x = "Notowanie", y = "Pozycja",
+         caption = "źródło: pocalewicz.com") +
+    theme(legend.position = "none",
+          strip.text = element_text(size = 7, face = "bold")) 
+    #scale_colour_viridis_d(option = "viridis")
+    #scale_colour_hue(h = c(0, 90))
+
+#ggsave(file="charts/top_12_changes.png", width=12, height=10, dpi=300)
+```
+
+```{r}
+rank_diff_bottom <- df |>
+    inner_join(
+        rank_diff |>
+            filter(liczba_miejsc > 1) |>
+            #filter(min_miejsce < 350) |>
+            slice_min(roznica_miejsc, n = 20) |>
+            select(id),
+        "id",
+        "innner"
+    )
+
+rank_diff_bottom |>
+    mutate(id = fct_reorder(id, pozycja, .fun = mean, .desc = FALSE)) %>%
+    ggplot(aes(x = notowanie, y = pozycja, colour = id, group = id)) +
+    geom_line(size = 1) +
+    geom_point() +
+    facet_wrap(vars(id), nrow = 4) +
+    theme_minimal() +
+    theme(legend.position = "none",
+          strip.text = element_text(size = 7, face = "bold")) +
+    scale_y_continuous(trans = scales::reverse_trans()) +
+    labs(title = "Utwory z najmniejszą różnicą pozycji na liście Top Radia 357",
+         subtitle = "Dla piosenek, które pojawiły się co najmniej dwa razy",
+         x = "Notowanie", y = "Pozycja",
+         caption = "źródło: pocalewicz.com")
+
+#ggsave(file="charts/top_12_changes.png", width=12, height=10, dpi=300)
+```
+
+```{r}
+rank_diff_bottom_sd <- df |>
+    inner_join(
+        rank_diff |>
+            filter(liczba_miejsc > 1) |>
+            arrange(desc(sd_miejsce)) |>
+            #filter(min_miejsce < 350) |>
+            slice_min(sd_miejsce, n = 20) |>
+            select(id),
+        "id",
+        "innner"
+    )
+
+rank_diff_bottom_sd |>
+    mutate(id = fct_reorder(id, pozycja, .fun = mean, .desc = FALSE)) %>%
+    ggplot(aes(x = notowanie, y = pozycja, colour = id, group = id)) +
+    geom_line(size = 1) +
+    geom_point() +
+    facet_wrap(vars(id), nrow = 4) +
+    theme_minimal() +
+    theme(legend.position = "none",
+          strip.text = element_text(size = 7, face = "bold")) +
+    scale_y_continuous(trans = scales::reverse_trans()) +
+    labs(title = "Piosenki z najmniejszą różnicą pozycji na liście Top Radia 357",
+         x = "Notowanie", y = "Pozycja",
+         caption = "źródło: pocalewicz.com")
+```
+
+## Flow diagram
+
+```{r}
+vaccinations
+```
+
+
+```{r}
+
+# Sprawdź https://corybrunson.github.io/ggalluvial/
+
+df2 <- df |>
+    select(artysta, notowanie) |>
+    distinct() |>
+    mutate(notowanie = factor(notowanie, levels = c("#1", "#2", "#3", "#4", "#5")))
+
+df2$unique_id <- 1:nrow(df2)
+```
+
+```{r}
+df2 |>
+    ggplot(aes(y = unique_id, str = artysta, axis1 = notowanie)) +
+      geom_flow(aes(fill = notowanie), 
+                curve_type = "cubic",   # smooth curves
+                alpha = 0.8) +
+      geom_stratum(aes(fill = notowanie), width = 0.3) +
+      geom_text(stat = "stratum", 
+                aes(label = after_stat(stratum)), 
+                size = 3) +
+      scale_x_discrete(limits = c("#1", "#2", "#3", "#4", "#5"), 
+                       expand = c(0.1, 0.05)) +
+      scale_fill_viridis_d(option = "plasma") +
+      labs(title = "Artist Presence Across Music Charts",
+           subtitle = "Flows show retention from #1 to #5") +
+      theme_void() +
+      theme(legend.position = "bottom",
+            plot.title = element_text(hjust = 0.5))
+```
+
+## Wzloty i upadki
+
+```{r}
+df %>%
+    filter(!notowanie == "#1") |>
+    ggplot(aes(zmiana, fill = notowanie)) +
+    geom_histogram(alpha = 0.75) +
+    facet_wrap(vars(notowanie), nrow = 1) +
+    labs(x = "Zmiana pozycji względem poprzedniego notowania", y = "Liczba piosenek",
+         title = "") +
+    theme(legend.position = "none")
+```
+
+```{r}
+df |>
+    filter(!notowanie == "#1") |>
+    group_by(notowanie) |>
+    summarise(max_zmiana = max(zmiana, na.rm = TRUE),
+              min_zmiana = min(zmiana, na.rm = TRUE),
+              sd_zmiana  = round(sd(zmiana, na.rm = TRUE), 1)
+              )
+```
+
+```{r}
+df |>
+    filter(zmiana == 0) |>
+    group_by(notowanie) |>
+    summarise(n())
+```
+
