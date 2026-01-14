@@ -534,7 +534,7 @@ df2 |>
 ## Wzloty i upadki
 
 ```{r}
-df %>%
+df |>
     filter(!notowanie == "#1") |>
     ggplot(aes(zmiana, fill = notowanie)) +
     geom_histogram(alpha = 0.75) +
