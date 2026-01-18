@@ -1,0 +1,472 @@
+id;rok_wydania;gatunek
+Queen - Bohemian Rhapsody;1975;Rock progresywny
+Dire Straits - BROTHERS IN ARMS;1985;Soft rock
+Led Zeppelin - STAIRWAY TO HEAVEN;1971;Hard rock
+The Doors - RIDERS ON THE STORM;1971;Rock psychodeliczny
+Archive - AGAIN;2002;Trip-hop
+Metallica - NOTHING ELSE MATTERS;1991;Heavy metal
+Pink Floyd - WISH YOU WERE HERE;1975;Rock progresywny
+John Lennon - IMAGINE;1971;Pop
+Guns N' Roses - NOVEMBER RAIN;1991;Hard rock
+Deep Purple - CHILD IN TIME;1970;Hard rock
+Nirvana - SMELLS LIKE TEEN SPIRIT;1991;Grunge
+Depeche Mode - Enjoy The Silence;1990;Synth-pop
+Eagles - HOTEL CALIFORNIA;1976;Soft rock
+The Cranberries - ZOMBIE;1994;Rock alternatywny
+Prince - PURPLE RAIN;1984;Pop-rock
+King Crimson - EPITAPH;1969;Rock progresywny
+Marillion - KAYLEIGH;1985;Neo-progressive rock
+Pink Floyd - SHINE ON YOU CRAZY DIAMOND;1975;Rock progresywny
+Pink Floyd - HIGH HOPES;1994;Rock progresywny
+Bruce Springsteen - STREETS OF PHILADELPHIA;1993;Pop
+The Beatles - YESTERDAY;1965;Pop
+Pink Floyd - COMFORTABLY NUMB;1979;Rock progresywny
+Frank Sinatra - MY WAY;1969;Pop
+U2 - ONE;1991;Rock
+Led Zeppelin - KASHMIR;1975;Hard rock
+Louis Armstrong - WHAT A WONDERFUL WORLD;1967;Jazz
+Genesis - MAMA;1983;Rock progresywny
+David Bowie - SPACE ODDITY;1969;Glam rock
+The Cure - LULLABY;1989;Gothic rock
+AC/DC - Highway To Hell;1979;Hard rock
+Dire Straits - SULTANS OF SWING;1978;Rock
+Sinead O'Connor - NOTHING COMPARES 2 U;1990;Pop
+Queen - The Show Must Go On;1991;Hard rock
+Black Sabbath - Paranoid;1970;Heavy metal
+Dire Straits - MONEY FOR NOTHING;1985;Rock
+Metallica - One;1988;Heavy metal
+AC/DC - Thunderstruck;1990;Hard rock
+Sting - ENGLISHMAN IN NEW YORK;1987;Pop
+R.E.M. - LOSING MY RELIGION;1991;Rock alternatywny
+Peter Gabriel & Kate Bush - DON'T GIVE UP;1986;Art rock
+Alphaville - FOREVER YOUNG;1984;Synth-pop
+Eric Clapton - TEARS IN HEAVEN;1992;Soft rock
+Leonard Cohen - HALLELUJAH;1984;Folk-rock
+Radiohead - CREEP;1992;Rock alternatywny
+Simon And Garfunkel - THE SOUND OF SILENCE;1964;Folk-rock
+The Beatles - HEY JUDE;1968;Rock
+Phil Collins - IN THE AIR TONIGHT;1981;Soft rock
+Pearl Jam - JEREMY;1991;Grunge
+Queen - Innuendo;1991;Hard rock
+The Police - EVERY BREATH YOU TAKE;1983;New wave
+Pink Floyd - HEY YOU;1979;Rock progresywny
+Eric Clapton - LAYLA (UNPLUGGED);1992;Blues-rock
+Pink Floyd - ANOTHER BRICK IN THE WALL PART II;1979;Rock progresywny
+Depeche Mode - Personal Jesus;1989;Synth-pop
+George Michael - CARELESS WHISPER;1984;Pop
+Metallica - The Unforgiven;1991;Heavy metal
+Metallica - Master Of Puppets;1986;Thrash metal
+Deep Purple - SMOKE ON THE WATER;1972;Hard rock
+a-ha - TAKE ON ME;1984;Synth-pop
+Omega - GYÖNGYHAJÚ LÁNY;1969;Hard rock
+The Doors - THE END;1967;Rock psychodeliczny
+David Bowie - LET'S DANCE;1983;Dance-rock
+The Animals - HOUSE OF THE RISING SUN;1964;Folk-rock
+Iron Maiden - Fear Of The Dark;1992;Heavy metal
+U2 - WITH OR WITHOUT YOU;1987;Rock
+George Michael - Freedom! 90;1990;Pop
+Pink Floyd - TIME;1973;Rock progresywny
+Europe - THE FINAL COUNTDOWN;1986;Hard rock
+The Beatles - LET IT BE;1970;Pop-rock
+Red Hot Chili Peppers - CALIFORNICATION;1999;Rock alternatywny
+Deep Purple - PERFECT STRANGERS;1984;Hard rock
+Amy Winehouse - BACK TO BLACK;2006;Soul
+David Bowie - HEROES;1977;Art rock
+Leonard Cohen - DANCE ME TO THE END OF LOVE;1984;Folk-pop
+Metallica - Enter Sandman;1991;Heavy metal
+Michael Jackson - BILLIE JEAN;1982;Pop
+Bob Marley - NO WOMAN, NO CRY;1974;Reggae
+Barbra Streisand - WOMAN IN LOVE;1980;Pop
+The Police - ROXANNE;1978;New wave
+Sting - SHAPE OF MY HEART;1993;Pop-rock
+Nirvana - COME AS YOU ARE;1991;Grunge
+Sting - FRAGILE;1987;Soft rock
+The Cure - LOVESONG;1989;Gothic rock
+ABC - THE LOOK OF LOVE;1982;Synth-pop
+ABBA - DANCING QUEEN;1976;Disco
+Pearl Jam - ALIVE;1991;Grunge
+Bob Dylan - KNOCKIN' ON HEAVEN'S DOOR;1973;Folk-rock
+Monty Python - ALWAYS LOOK ON THE BRIGHT SIDE OF LIFE;1979;Komedia
+Phil Collins - ANOTHER DAY IN PARADISE;1989;Soft rock
+The Rolling Stones - ANGIE;1973;Rock
+Adele - SKYFALL;2012;Pop
+Iggy Pop - THE PASSENGER;1977;Punk rock
+Gotye feat. Kimbra - SOMEBODY THAT I USED TO KNOW;2011;Art pop
+Joy Division - LOVE WILL TEAR US APART;1980;Post-punk
+Dire Straits - PRIVATE INVESTIGATIONS;1982;Art rock
+Genesis - HOME BY THE SEA;1983;Rock progresywny
+Led Zeppelin - WHOLE LOTTA LOVE;1969;Hard rock
+Toto - AFRICA;1982;Soft rock
+David Bowie & Pat Metheny - THIS IS NOT AMERICA;1985;Pop
+Queen - Love Of My Life (Live);1979;Soft rock
+The Moody Blues - NIGHTS IN WHITE SATIN;1967;Rock progresywny
+Frankie Goes To Hollywood - The Power Of Love;1984;Synth-pop
+Jimi Hendrix Experience - HEY JOE;1966;Blues-rock
+Adele - SOMEONE LIKE YOU (LIVE);2011;Soul
+Beastie Boys - SABOTAGE;1994;Rap rock
+Queen - Who Wants to Live Forever;1986;Hard rock
+Nick Cave & The Bad Seeds - INTO MY ARMS;1997;Rock alternatywny
+Guns N' Roses - KNOCKIN' ON HEAVEN'S DOOR;1990;Hard rock
+Ultravox - DANCING WITH TEARS IN MY EYES;1984;Synth-pop
+Depeche Mode - Walking In My Shoes;1993;Synth-pop
+Alanis Morissette - IRONIC;1995;Rock alternatywny
+Madonna - FROZEN;1998;Electronica
+INXS - NEVER TEAR US APART;1987;New wave
+Pearl Jam - BLACK;1991;Grunge
+Michael Jackson - THRILLER;1982;Pop
+The Doors - LIGHT MY FIRE;1967;Rock psychodeliczny
+Queen - We Are the Champions;1977;Arena rock
+Alice In Chains - WOULD?;1992;Grunge
+Adele - HELLO;2015;Soul
+ABBA - THE WINNER TAKES IT ALL;1980;Pop
+The Beatles - ALL YOU NEED IS LOVE;1967;Pop
+Kate Bush - RUNNING UP THAT HILL;1985;Art pop
+George Michael - JESUS TO A CHILD;1996;Pop
+Eurythmics - SWEET DREAMS (ARE MADE OF THIS);1983;Synth-pop
+Chuck Mangione - CHILDREN OF SANCHEZ;1978;Jazz-fusion
+Scorpions - WIND OF CHANGE;1990;Hard rock
+Guns N' Roses - SWEET CHILD O'MINE;1987;Hard rock
+Chris Isaak - WICKED GAME;1989;Soft rock
+The Clash - LONDON CALLING;1979;Punk rock
+Pearl Jam - CRAZY MARY;1993;Grunge
+R.E.M. - EVERYBODY HURTS;1992;Rock alternatywny
+Gary Moore - STILL GOT THE BLUES;1990;Blues-rock
+Foreigner - I WANT TO KNOW WHAT LOVE IS;1984;Soft rock
+Nick Cave & Kylie Minogue - WHERE THE WILD ROSES GROW;1995;Rock alternatywny
+Massive Attack - TEARDROP;1998;Trip hop
+Rage Against The Machine - KILLING IN THE NAME;1992;Rap metal
+Bee Gees - STAYIN' ALIVE;1977;Disco
+Red Hot Chili Peppers - UNDER THE BRIDGE;1991;Rock alternatywny
+Chris Rea - THE ROAD TO HELL;1989;Blues-rock
+Procol Harum - A WHITER SHADE OF PALE;1967;Rock psychodeliczny
+Daft Punk - GET LUCKY;2013;Disco
+Queen - Radio Ga Ga;1984;Synth-pop
+Bruce Springsteen - BORN IN THE U.S.A.;1984;Rock
+Guns N' Roses - DON'T CRY;1991;Hard rock
+Kate Bush - WUTHERING HEIGHTS;1978;Art pop
+Aerosmith - DREAM ON;1973;Hard rock
+Faith No More - EASY;1992;Funk metal
+The Cure - FRIDAY I'M IN LOVE;1992;Rock alternatywny
+Kings Of Leon - SEX ON FIRE;2008;Rock alternatywny
+The White Stripes - SEVEN NATION ARMY;2003;Rock
+Pink Floyd - MONEY;1973;Rock progresywny
+Janis Joplin - SUMMERTIME;1968;Blues rock
+Marillion - LAVENDER;1985;Neo-progressive rock
+Faith No More - EPIC;1989;Funk metal
+Aerosmith - CRAZY;1993;Hard rock
+The Cars - DRIVE;1984;Soft rock
+Nirvana - The Man Who Sold The World;1993;Grunge
+Camel - STATIONARY TRAVELLER;1984;Rock progresywny
+Amy Winehouse - REHAB;2006;Soul
+Depeche Mode - Never Let Me Down Again;1987;Synth-pop
+Johnny Cash - HURT;2002;Rock alternatywny
+Electric Light Orchestra - TICKET TO THE MOON;1981;Synth-pop
+Katie Melua - NINE MILLION BICYCLES;2005;Pop
+Freddie Mercury & Montserrat Caballe - BARCELONA;1987;Classical crossover
+Clannad - ROBIN (THE HOODED MAN);1984;New age
+Bryan Adams - (EVERYTHING I DO) I DO IT FOR YOU;1991;Soft rock
+Sade - SMOOTH OPERATOR;1984;Smooth jazz
+David Bowie - ABSOLUTE BEGINNERS;1986;Pop
+Linkin Park - IN THE END;2000;Nu metal
+Sting - FIELDS OF GOLD;1993;Pop
+Elton John - I'M STILL STANDING;1983;Pop-rock
+Coldplay - FIX YOU;2005;Rock alternatywny
+Blur - SONG 2;1997;Rock alternatywny
+Kraftwerk - DAS MODEL;1978;Electronic
+Mike Oldfield - TUBULAR BELLS;1973;Rock progresywny
+The Rolling Stones - (I CAN'T GET NO) SATISFACTION;1965;Rock
+Chris de Burgh - THE LADY IN RED;1986;Pop
+Queen - I Want to Break Free;1984;Pop-rock
+Tina Turner - PRIVATE DANCER;1984;Pop
+Metallica - WHISKEY IN THE JAR;1998;Hard rock
+Whitney Houston - I WILL ALWAYS LOVE YOU;1992;Pop
+Oasis - WONDERWALL;1995;Britpop
+The Alan Parsons Project - DON'T ANSWER ME;1984;Soft rock
+Jean Michel Jarre - OXYGENE 4;1976;Electronic
+Eurythmics - HERE COMES THE RAIN AGAIN;1983;Synth-pop
+Jon And Vangelis - I'LL FIND MY WAY HOME;1981;Electronic
+a-ha - HUNTING HIGH AND LOW;1985;Synth-pop
+Buena Vista Social Club - CHAN CHAN;1997;Son cubano
+Soundgarden - BLACK HOLE SUN;1994;Grunge
+Edith Piaf - NON, JE NE REGRETTE RIEN;1960;Chanson
+Cocteau Twins - PANDORA;1984;Dream pop
+Joe Cocker - YOU ARE SO BEAUTIFUL;1974;Soul
+U2 - I STILL HAVEN'T FOUND...;1987;Rock
+David Bowie - LAZARUS;2015;Art rock
+Elvis Presley - LOVE ME TENDER;1956;Pop
+Dolly Parton - JOLENE;1973;Country
+Elvis Presley - ALWAYS ON MY MIND;1972;Country
+Depeche Mode - Policy Of Truth;1990;Synth-pop
+System Of A Down - CHOP SUEY!;2001;Nu metal
+Madonna - LIKE A PRAYER;1989;Pop
+Elton John - ROCKET MAN;1972;Soft rock
+Dire Straits - TELEGRAPH ROAD;1982;Art rock
+The Alan Parsons Project - LA SAGRADA FAMILIA;1987;Rock progresywny
+Sade - NO ORDINARY LOVE;1992;Soul
+Queen - Somebody to Love;1976;Rock
+Elton John - SACRIFICE;1989;Soft rock
+Bee Gees - HOW DEEP IS YOUR LOVE;1977;Pop
+Budgie - PARENTS;1973;Rock progresywny
+Aretha Franklin - RESPECT;1967;Soul
+Bon Jovi - IT'S MY LIFE;2000;Hard rock
+No Doubt - DON'T SPEAK;1995;Rock alternatywny
+Joe Cocker - WITH A LITTLE HELP...;1968;Blues-rock
+Phil Collins - AGAINST ALL ODDS;1984;Soft rock
+Led Zeppelin - SINCE I'VE BEEN LOVING YOU;1970;Blues-rock
+Massive Attack - UNFINISHED SYMPATHY;1991;Trip hop
+Pink Floyd - LEARNING TO FLY;1987;Rock progresywny
+Black - WONDERFUL LIFE;1986;Pop
+George Michael - FAITH;1987;Pop
+Bobby McFerrin - DON'T WORRY, BE HAPPY;1988;Reggae
+Black Sabbath - Iron Man;1970;Heavy metal
+Ennio Morricone - CHI MAI;1971;Muzyka filmowa
+Led Zeppelin - IMMIGRANT SONG;1970;Hard rock
+Linkin Park - NUMB;2003;Nu metal
+Adele - ROLLING IN THE DEEP;2010;Soul
+Bronski Beat - SMALLTOWN BOY;1984;Synth-pop
+Tina Turner & David Bowie - Tonight (live);1984;Pop-rock
+Jimi Hendrix - ALL ALONG THE WATCHTOWER;1968;Rock psychodeliczny
+Gorillaz - CLINT EASTWOOD;2001;Hip hop
+The Clash - SHOULD I STAY OR SHOULD I GO;1982;Punk rock
+Roxette - LISTEN TO YOUR HEART;1988;Pop-rock
+George Michael - OLDER;1996;Pop
+The Rolling Stones - PAINT IT BLACK;1966;Rock psychodeliczny
+The Doors - PEOPLE ARE STRANGE;1967;Rock psychodeliczny
+OMD - ENOLA GAY;1980;Synth-pop
+Jaromir Nohavica - MINULOST;2006;Folk
+Marillion - FUGAZI;1984;Neo-progressive rock
+Coldplay - VIVA LA VIDA;2008;Pop
+Alice Cooper - POISON;1989;Hard rock
+Queen - We Will Rock You;1977;Rock
+Michael Jackson - DIRTY DIANA;1987;Pop-rock
+4 Non Blondes - WHAT'S UP;1992;Rock alternatywny
+AC/DC - Back In Black;1980;Hard rock
+Michael Jackson - SMOOTH CRIMINAL;1987;Pop
+Leonard Cohen - IN MY SECRET LIFE;2001;Folk-pop
+The Cure - JUST LIKE HEAVEN;1987;Rock alternatywny
+Berlin - TAKE MY BREATH AWAY;1986;Synth-pop
+New Order - BLUE MONDAY;1983;Synth-pop
+Annie Lennox - WHY;1992;Pop
+Wham! - LAST CHRISTMAS;1984;Pop
+Bryan Adams, Rod Stewart, Sting - ALL FOR LOVE;1993;Soft rock
+Enya - ORINOCO FLOW;1988;New age
+The Beatles - COME TOGETHER;1969;Blues-rock
+Pet Shop Boys - IT'S A SIN;1987;Synth-pop
+Kate Bush - BABOOSHKA;1980;Art pop
+Classix Nouveaux - NEVER NEVER COMES;1982;New wave
+Frank Sinatra - NEW YORK, NEW YORK;1977;Pop
+Dead Can Dance - AMNESIA;2012;World music
+U2 - BEAUTIFUL DAY;2000;Rock
+Janis Joplin - CRY BABY;1971;Blues rock
+Tool - SCHISM;2001;Metal progresywny
+Eric Clapton - WONDERFUL TONIGHT;1977;Soft rock
+a-ha - CRYING IN THE RAIN;1990;Synth-pop
+Red Box - CHENKO;1983;New wave
+David Bowie - CHINA GIRL;1983;New wave
+Lenny Kravitz - I BELONG TO YOU;1998;Soul
+Bon Jovi - LIVIN' ON A PRAYER;1986;Hard rock
+U2 - PRIDE (IN THE NAME OF LOVE);1984;Rock
+Coldplay - THE SCIENTIST;2002;Rock alternatywny
+Beverley Craven - PROMISE ME;1990;Pop
+Björk - ALL IS FULL OF LOVE;1997;Trip hop
+Eva Cassidy - FIELDS OF GOLD;1996;Folk-pop
+ABBA - MAMMA MIA;1975;Pop
+Janis Joplin - PIECE OF MY HEART;1968;Blues rock
+Freddie Mercury - I WAS BORN TO LOVE YOU;1985;Disco
+Dire Straits - ROMEO AND JULIET;1980;Soft rock
+Alphaville - BIG IN JAPAN;1984;Synth-pop
+The Beatles - STRAWBERRY FIELDS FOREVER;1967;Rock psychodeliczny
+Chris Rea - LOOKING FOR THE SUMMER;1991;Soft rock
+Radiohead - KARMA POLICE;1997;Rock alternatywny
+Jon And Vangelis - THE FRIENDS OF MR. CAIRO;1981;Electronic
+Rammstein - AMERIKA;2004;Industrial metal
+The Alan Parsons Project - EYE IN THE SKY;1982;Soft rock
+Uriah Heep - JULY MORNING;1971;Hard rock
+Patrick Swayze - SHE'S LIKE THE WIND;1987;Soft rock
+Basia - NEW DAY FOR YOU;1987;Smooth jazz
+Genesis - LAND OF CONFUSION;1986;Rock
+Lionel Richie - HELLO;1983;Pop
+Aretha Franklin - YOU MAKE ME FEEL...;1967;Soul
+Depeche Mode - I Feel You;1993;Synth-pop
+Depeche Mode - People Are People;1984;Synth-pop
+Rod Stewart - SAILING;1975;Soft rock
+Tina Turner - THE BEST;1989;Pop-rock
+Fleetwood Mac - DREAMS;1977;Soft rock
+Andrea Bocelli & Sarah Brightman - TIME TO SAY GOODBYE;1995;Classical crossover
+Kings Of Leon - USE SOMEBODY;2008;Rock alternatywny
+Björk - HUMAN BEHAVIOUR;1993;Art pop
+Bob Dylan - BLOWIN' IN THE WIND;1963;Folk
+The Prodigy - BREATHE;1996;Big beat
+Earth, Wind & Fire - SEPTEMBER;1978;Disco
+Scorpions - STILL LOVING YOU;1984;Hard rock
+Faithless - INSOMNIA;1995;Trance
+Queen - These Are the Days...;1991;Soft rock
+Mike Oldfield & Maggie Reilly - MOONLIGHT SHADOW;1983;Pop-rock
+INXS - BY MY SIDE;1990;Pop-rock
+The Beatles - WHILE MY GUITAR GENTLY WEEPS;1968;Rock
+The Prodigy - FIRESTARTER;1996;Big beat
+Guns N' Roses - WELCOME TO THE JUNGLE;1987;Hard rock
+Coldplay - YELLOW;2000;Rock alternatywny
+Bob Dylan - LIKE A ROLLING STONE;1965;Folk-rock
+Ella Fitzgerald - MANHATTAN;1956;Jazz
+R.E.M. - DRIVE;1992;Rock alternatywny
+Lou Reed - PERFECT DAY;1972;Art rock
+Kansas - DUST IN THE WIND;1977;Folk-rock
+Björk - IT'S OH SO QUIET;1995;Pop
+Placebo & David Bowie - WITHOUT YOU I'M NOTHING;1998;Rock alternatywny
+Johnny Cash - RING OF FIRE;1963;Country
+Iron Maiden - Run To The Hills;1982;Heavy metal
+King Crimson - THE COURT OF THE CRIMSON KING;1969;Rock progresywny
+Peter Gabriel - RED RAIN;1986;Art rock
+Barry White - YOU'RE THE FIRST...;1974;Disco
+Joe Dassin - ET SI TU N'EXISTAIS PAS;1975;Chanson
+Jean Michel Jarre - SOUVENIR OF CHINA;1982;Electronic
+Duran Duran - ORDINARY WORLD;1993;Rock alternatywny
+The Doors - BREAK ON THROUGH;1967;Rock psychodeliczny
+Sting & Cheb Mami - DESERT ROSE;1999;World music
+Edith Piaf - MILORD;1959;Chanson
+Cyndi Lauper - TIME AFTER TIME;1983;New wave
+The Rolling Stones - SYMPATHY FOR THE DEVIL;1968;Rock
+Goo Goo Dolls - IRIS;1998;Rock alternatywny
+U2 - WHERE THE STREETS HAVE NO NAME;1987;Rock
+Roxette - IT MUST HAVE BEEN LOVE;1987;Pop-rock
+Madonna - VOGUE;1990;Pop
+John Lennon - WOMAN;1980;Pop-rock
+Pixies - WHERE IS MY MIND?;1988;Rock alternatywny
+Portishead - GLORY BOX;1994;Trip hop
+Stereophonics - GRAFFITI ON THE TRAIN;2013;Rock
+Bob Marley - REDEMPTION SONG;1980;Reggae
+The Fugees - KILLING ME SOFTLY...;1996;R&B
+David Bowie - STARMAN;1972;Glam rock
+Fleetwood Mac - LITTLE LIES;1987;Soft rock
+The Cranberries - ODE TO MY FAMILY;1994;Rock alternatywny
+Santana - SAMBA PA TI;1970;Latin rock
+Aretha Franklin - I SAY A LITTLE PRAYER;1968;Soul
+Enya - MAY IT BE;2001;New age
+Fleetwood Mac - THE CHAIN;1977;Rock
+Foo Fighters - THE PRETENDER;2007;Hard rock
+The Cure - BOYS DON'T CRY;1979;Post-punk
+Michael Jackson - EARTH SONG;1995;Pop
+Placebo - EVERY YOU EVERY ME;1998;Rock alternatywny
+Limahl - NEVER ENDING STORY;1984;Synth-pop
+Beirut - POSTCARDS FROM ITALY;2006;Indie folk
+Leonard Cohen - SUZANNE;1967;Folk
+U2 - NEW YEAR'S DAY;1983;Rock
+Guns N' Roses - PARADISE CITY;1987;Hard rock
+The Rolling Stones - ANYBODY SEEN MY BABY;1997;Rock
+Derek And The Dominos - LAYLA;1970;Blues-rock
+Iron Maiden - The Number Of The Beast;1982;Heavy metal
+Queen & David Bowie - Under Pressure;1981;Rock
+Disturbed - The Sound of Silence;2015;Heavy metal
+Lady Gaga & Bradley Cooper - Shallow;2018;Pop-rock
+Hozier - Take Me To Church;2013;Indie rock
+Coolio - GANGSTA'S PARADISE;1995;Hip hop
+Vangelis - CHARIOTS OF FIRE;1981;Muzyka filmowa
+Ben E. King - STAND BY ME;1961;Soul
+Elvis Presley - CAN'T HELP FALLING IN LOVE;1961;Pop
+Eminem feat. Dido - STAN;2000;Hip hop
+Annie Lennox - NO MORE I LOVE YOU'S;1995;Pop
+Red Hot Chili Peppers - OTHERSIDE;1999;Rock alternatywny
+Amy Winehouse - YOU KNOW I'M NO GOOD;2006;Soul
+Candy Dulfer & Dave Stewart - LILY WAS HERE;1989;Jazz
+Tanita Tikaram - TWIST IN MY SOBRIETY;1988;Pop
+Eminem - WITHOUT ME;2002;Hip hop
+Bill Withers - AIN'T NO SUNSHINE;1971;Soul
+10cc - I'M NOT IN LOVE;1975;Pop
+Audrey Hepburn - Moon River;1961;Pop
+Ennio Morricone - GABRIEL'S OBOE;1986;Muzyka filmowa
+The Mamas & The Papas - CALIFORNIA DREAMIN';1965;Pop
+The Cure - A Forest;1980;Post-punk
+Röyksopp - WHAT ELSE IS THERE?;2005;Electropop
+Vangelis - CONQUEST OF PARADISE;1992;Electronic
+George Michael - Father Figure;1987;Pop
+Bonnie Tyler - TOTAL ECLIPSE OF THE HEART;1983;Pop
+Fleetwood Mac - SEVEN WONDERS;1987;Soft rock
+The Bolshoi - SUNDAY MORNING;1986;Gothic rock
+The Cranberries - Dreams;1992;Rock alternatywny
+Beastie Boys - FIGHT FOR YOUR RIGHT;1986;Rap rock
+Yes - OWNER OF A LONELY HEART;1983;Rock progresywny
+Seal - Kiss From A Rose;1994;Pop
+Rodriguez - Sugar Man;1970;Folk
+The Chemical Brothers - GALVANIZE;2005;Electronic
+Blondie - HEART OF GLASS;1978;Disco
+Michael Jackson - BEAT IT;1982;Rock
+Talking Heads - PSYCHO KILLER;1977;New wave
+Motörhead - Ace Of Spades;1980;Heavy metal
+Aerosmith - I DON'T WANT TO MISS A THING;1998;Rock
+Radiohead - NO SURPRISES;1997;Rock alternatywny
+Duran Duran - COME UNDONE;1993;Rock alternatywny
+Alicia Keys - FALLIN';2001;Soul
+Queen - Don't Stop Me Now;1978;Rock
+Suzanne Vega - LUKA;1987;Folk-pop
+Rammstein - Radio;2019;Industrial metal
+Dire Straits - Your Latest Trick;1985;Smooth jazz
+Chris Rea - Driving home for Christmas;1986;Pop
+Arctic Monkeys - Do I Wanna Know;2013;Indie rock
+Stevie Wonder - I JUST CALLED TO SAY I LOVE YOU;1984;Pop
+Status Quo - IN THE ARMY NOW;1986;Rock
+George Michael & Queen - Somebody To Love (Live);1992;Rock
+Cigarettes After Sex - Sweet;2017;Dream pop
+Michael Kiwanuka - Cold Little Heart;2016;Soul
+Simply Red - IF YOU DON'T KNOW ME...;1989;Soul
+Santana - EUROPA;1976;Latin rock
+Nena - 99 LUFTBALLONS;1983;New wave
+Eminem - Lose Yourself;2002;Hip hop
+Tears For Fears - SHOUT;1984;Synth-pop
+Jay-Z & Alicia Keys - Empire State of Mind;2009;Hip hop
+Simon And Garfunkel - MRS. ROBINSON;1968;Folk-rock
+Tina Turner - GOLDENEYE;1995;Pop
+USA For Africa - WE ARE THE WORLD;1985;Pop
+Florence And The Machine - Dog Days Are Over;2008;Indie rock
+Lana Del Rey - Summertime Sadness;2012;Trip hop
+Basia - CRUISING FOR BRUISING;1989;Sophisti-pop
+Bryan Ferry - Slave To Love;1985;Sophisti-pop
+Céline Dion - MY HEART WILL GO ON;1997;Pop
+Queen - Another One Bites the Dust;1980;Rock
+Tom Odell - Another Love;2012;Pop
+The Verve - BITTER SWEET SYMPHONY;1997;Britpop
+Sia - Chandelier;2014;Pop
+Cyndi Lauper - TRUE COLORS;1986;Pop
+Meat Loaf - I'D DO ANYTHING FOR LOVE;1993;Rock progresywny
+Skunk Anansie - Hedonism;1996;Rock alternatywny
+Madonna - LA ISLA BONITA;1986;Pop
+The Beatles - Here Comes The Sun;1969;Pop-rock
+Billie Eilish - Bad Guy;2019;Electropop
+Michael Jackson - Liberian girl;1987;Pop
+Jack Savoretti - YOU DON'T HAVE TO SAY YOU LOVE ME;2017;Pop
+Rammstein - Du hast;1997;Industrial metal
+Rammstein - Sonne;2001;Industrial metal
+Moby - WHY DOES MY HEART FEEL SO BAD?;1999;Downtempo
+Tracy Chapman - FAST CAR;1988;Folk-rock
+Dido - WHITE FLAG;2003;Pop
+Billie Eilish - No Time To Die;2020;Pop
+Oasis - DON'T LOOK BACK IN ANGER;1995;Britpop
+System Of A Down - Toxicity;2001;Nu metal
+Billie Eilish - Birds of a Feather;2024;Pop
+Ozzy Osbourne - Mama I'm Coming Home;1991;Heavy metal
+Black Sabbath - CHANGES;1972;Heavy metal
+Ozzy Osbourne - DREAMER;2001;Heavy metal
+Jennifer Rush - THE POWER OF LOVE;1984;Pop
+Bill Medley & Jennifer Warner - (I've Had) The Time of My Life;1987;Pop
+Mark Knopfler's Guitar Heroes - Going Home;1983;Rock instrumentalny
+Alannah Myles - BLACK VELVET;1989;Rock
+Roberta Flack - KILLING ME SOFTLY...;1973;Soul
+David Gilmour - Between Two Points;2024;Rock
+Dalida & Alain Delon - PAROLES, PAROLES;1973;Chanson
+Whitney Houston - I HAVE NOTHING;1992;Pop
+Bryan Adams - HEAVEN;1984;Soft rock
+Belinda Carlisle - HEAVEN IS A PLACE ON EARTH;1987;Pop-rock
+Bruce Springsteen - I'm On Fire;1984;Rock
+Amy Macdonald - THIS IS THE LIFE;2007;Folk
+Zaz - Si jamais j'oublie;2015;Chanson
+Dave Brubeck Quartet - TAKE FIVE;1959;Jazz
+America - A HORSE WITH NO NAME;1971;Folk-rock
+Bryan Ferry - Don't Stop The Dance;1985;Pop
+The Boomtown Rats - I DON'T LIKE MONDAYS;1979;New wave
+Pet Shop Boys - ALWAYS ON MY MIND;1987;Synth-pop
+Roxy Music - AVALON;1982;Art rock
+Malcolm McLaren & Catherine Deneuve - PARIS PARIS;1994;Jazz
+Midnight Oil - BEDS ARE BURNING;1987;Rock alternatywny
+Billy Joel - UPTOWN GIRL;1983;Pop
+Fool's Garden - LEMON TREE;1995;Pop
+Frank Sinatra - STRANGERS IN THE NIGHT;1966;Pop
