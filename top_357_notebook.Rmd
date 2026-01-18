@@ -133,7 +133,7 @@ df |>
          subtitle = "Z roku na rok rośnie różnorodność wykonawców",
          caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/artists_per_chart.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_artists_per_chart.png", width=12, height=8, dpi=300)
 ```
 
 ```{r}
@@ -149,7 +149,7 @@ df |>
          title = "Kiedy powstały utwory notowane na liście Top Radia 357?",
          caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/histogram_years.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_histogram_years.png", width=12, height=8, dpi=300)
 ```
 
 
@@ -182,7 +182,7 @@ top_unique_songs |>
          x = "Liczba unikalnych utworów", y = "",
          caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/artists_by_frequency.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_artists_by_frequency.png", width=12, height=8, dpi=300)
 ```
 ```{r}
 top_artist_summary |>
@@ -197,7 +197,7 @@ top_artist_summary |>
          subtitle = "Zdecydowana większość artystów ma na liście jedną piosenkę, jeden zespół ma ich aż 13",
          caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/songs_per_artist.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_songs_per_artist.png", width=12, height=8, dpi=300)
 ```
 
 
@@ -217,7 +217,7 @@ top_total_songs |>
     labs(title = "Ile razy piosenki artysty/zespołu pojawiły się w Top Radia 357?",
          x = "", y = "", caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/total_songs_per_artist.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_total_songs_per_artist.png", width=12, height=8, dpi=300)
 ```
 
 
@@ -245,7 +245,7 @@ highest_songs_number_chart <- df |>
 
 highest_songs_number_chart
 
-ggsave(file="charts/top_artists_position_by_chart.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_top_artists_position_by_chart.png", width=12, height=8, dpi=300)
 ```
 
 ```{r}
@@ -309,7 +309,7 @@ df |>
     geom_point(size = 3) +
     scale_colour_manual(values = wes_palette("Darjeeling1"))
 
-ggsave(file="charts/one_time_hits.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_one_time_hits.png", width=12, height=8, dpi=300)
 ```
 
 ```{r}
@@ -328,7 +328,7 @@ new_songs_positions <- df |>
 
 new_songs_positions
 
-ggsave(file="charts/new_songs_positions.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_new_songs_positions.png", width=12, height=8, dpi=300)
 ```
 
 ```{r}
@@ -362,7 +362,7 @@ df |>
          subtitle = "Piosenki posortowane według pozycji w notowaniu #5") +
     theme(legend.position = "none")
 
-ggsave(file="charts/new_songs_positions.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_first_20_sorted_by_chart5.png", width=12, height=8, dpi=300)
 ```
 
 ## Pierwsza 20, ale uwzględnij wszystkie pozycje utworów
@@ -386,6 +386,8 @@ df |>
          title = "Miejsca piosenek, które chociaż raz były w pierwszej 20-stce Top Radia 357",
          subtitle = "Piosenki posortowane według pozycji w notowaniu #5") +
     theme(legend.position = "none")
+
+ggsave(file="charts/003_first_20_sorted_by_chart5_all20.png", width=12, height=8, dpi=300)
 ```
 
 
@@ -406,27 +408,13 @@ df |>
     theme(legend.position = "none")
 ```
 
-```{r}
-df |>
-    filter(id %in% top_20_wszystkie) |>
-    mutate(id = factor(id, levels = id_order)) |>
-    ggplot(aes(x = notowanie, y = id, fill = pozycja)) +
-    geom_tile(alpha = 0.75) +
-    geom_text(aes(label = pozycja)) +
-    scale_fill_gradientn(colours = rev(wes_palette("Zissou1", 100, type = "continuous"))) +
-    theme_minimal() +
-    labs(x="Notowanie", y="",
-         title = "Miejsca piosenek, które chociaż raz były w pierwszej 20-stce Top Radia 357",
-         subtitle = "Piosenki posortowane według pozycji w notowaniu #5") +
-    theme(legend.position = "none")
-```
 
 ```{r}
 df |>
     filter(id %in% top_20_wszystkie) |>
     mutate(wybrane_piosenki = id %in% c("Kate Bush - RUNNING UP THAT HILL", "Pink Floyd - SHINE ON YOU CRAZY DIAMOND")) |>
     ggplot(aes(notowanie, pozycja, group=id, colour = wybrane_piosenki)) +
-    geom_line(alpha = .5, size = 1.5) +
+    geom_line(alpha = .75, size = .75) +
     #geom_point(alpha = .5) +
     scale_y_continuous(trans = scales::reverse_trans()) +
     scale_colour_manual(values = c("grey50", "#F95F1F")) +
@@ -514,6 +502,8 @@ df |>
          x="Notowanie", y="Pozycja") +
     theme(legend.position = "none",
           strip.text = element_text(size = 7, face = "bold"))
+
+ggsave(file="charts/003_highiest_avg_position.png", width=12, height=8, dpi=300)
 ```
 
 
@@ -535,7 +525,7 @@ df |>
          title = "Ile razy każda piosenka była na liście Top Radia 357?", 
          caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/how_many_times_on_list.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_how_many_times_song_on_list.png", width=12, height=8, dpi=300)
 ```
 
 
@@ -554,7 +544,7 @@ df |>
          title = "Liczba nowości w każdym notowaniu Top Radia 357",
          caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/new_songs_per_chart.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_new_songs_per_chart.png", width=12, height=8, dpi=300)
 ```
 
 ```{r}
@@ -622,7 +612,7 @@ rank_diff |>
     theme_minimal() +
     theme(legend.position = "none")
 
-ggsave(file="charts/how_long_on_list_tiles.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_how_long_on_list_tiles.png", width=12, height=8, dpi=300)
 ```
 ## Utwory, które nie dotrwały do notowania #5
 
@@ -693,7 +683,7 @@ rank_diff_top |>
     #scale_colour_viridis_d(option = "viridis")
     #scale_colour_hue(h = c(0, 90))
 
-ggsave(file="charts/top_changes.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_top_changes.png", width=12, height=8, dpi=300)
 ```
 
 ```{r}
@@ -724,7 +714,7 @@ rank_diff_top_sd |>
          x = "Notowanie", y = "Pozycja",
          caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/top_changes_sd.png", width=12, height=8, dpi=300)
+#ggsave(file="charts/top_changes_sd.png", width=12, height=8, dpi=300)
 ```
 
 
@@ -759,7 +749,7 @@ rank_diff_bottom |>
          x = "Notowanie", y = "Pozycja",
          caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/smallest_changes.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_smallest_changes.png", width=12, height=8, dpi=300)
 ```
 
 
@@ -792,7 +782,7 @@ rank_diff_bottom_sd |>
          x = "Notowanie", y = "Pozycja",
          caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/smallest_changes_sd.png", width=12, height=8, dpi=300)
+#ggsave(file="charts/smallest_changes_sd.png", width=12, height=8, dpi=300)
 ```
 
 ## Gatunek
@@ -821,7 +811,7 @@ df |>
          x = "Liczba utworów", y = "",
          caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/most_popular_genre.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_most_popular_genre.png", width=12, height=8, dpi=300)
 ```
 
 
@@ -869,7 +859,7 @@ df |>
          title = "Miejsca na liście Top Radia 357 w zależności od gatunku muzycznego utworu",
          caption = "źródło: pocalewicz.com")
 
-ggsave(file="charts/position_by_genre.png", dpi=300)
+ggsave(file="charts/003_position_by_genre.png", dpi=300)
 ```
 
 
@@ -894,7 +884,7 @@ df |>
     theme(legend.position = "none") +
     scale_fill_manual(values = wes_palette("Darjeeling1"))
 
-ggsave(file="charts/position_changes.png", width=12, height=8, dpi=300)
+ggsave(file="charts/003_position_changes.png", width=12, height=8, dpi=300)
 ```
 
 ```{r}
